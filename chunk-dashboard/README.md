@@ -1,16 +1,80 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This project is built with **React** and **Vite**.
 
-Currently, two official plugins are available:
+## Prerequisites
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Before running the project, make sure you have:
 
-## React Compiler
+- Node.js (version 18 or later recommended)
+- npm (comes with Node.js)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+To verify your installation:
 
-## Expanding the Oxlint configuration
+```bash
+node -v
+npm -v
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Installation
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+cd <project-folder>
+```
+
+Install the project dependencies:
+
+```bash
+npm install
+```
+
+This will create the `node_modules` folder automatically.
+
+## Running the Development Server
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Vite will display a local URL similar to:
+
+```
+http://localhost:5173
+```
+
+Open this URL in your browser.
+
+## Building for Production
+
+To create an optimized production build:
+
+```bash
+npm run build
+```
+
+The generated files will be placed in the `dist` folder.
+
+## Previewing the Production Build
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Available Scripts
+
+- `npm run dev` – Starts the development server.
+- `npm run build` – Builds the application for production.
+- `npm run preview` – Previews the production build.
+- `npm run lint` – Runs the linter (if configured).
+
+## Notes
+
+- The `node_modules` folder is not included in the repository. Run `npm install` after cloning the project to install all dependencies.
+- Environment variables (if any) should be defined in a `.env` file.
